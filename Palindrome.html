@@ -1,0 +1,33 @@
+
+<!--
+Daniel Groveman
+CSC 102 Assignment 5.1
+palindrome.html
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="Palindrome.js"></script>
+    <link rel="stylesheet" href="Palindrome.css">
+    <title>Palindrome Checkeer</title>
+</head>
+<body>
+    <h1>Palindrome Checker</h1>
+    <form id="enteredText" onsubmit = "return false"> <!-- Prevents page from reloading on submit -->
+        <input type="text" id="inputText"> 
+        <input type="submit" value="Check" onclick="pChecker()"> <!-- Calls the palindrome checker function -->
+        
+    </form>
+    <p id="result">A palindrome is a word spelled the same forwards and backwards. Enter a word or phrase above and click "Check" to see if it is a palindrome.</p> <!-- Placeholder for result -->
+    <br>
+    <button id="saveButton" disabled onclick="savePalindrome()">Save Palindrome</button> <!-- Calls the save result function -->
+    <br>
+    <br>
+    <button id="viewButton" onclick="viewPalindromes()">View Saved Palindromes</button> <!-- Calls the view saved palindromes function -->
+    <br>
+    <br>
+    <p id="savedPalindromes"></p> <!-- Placeholder for saved palindromes -->
+</body>
+</html>
